@@ -1,0 +1,6 @@
+email,first_name,last_name,company,company_domain,job_title,linkedin_url,source,notes
+alex@example.com,Alex,Kim,Example CRM,example.com,VP Sales,https://www.linkedin.com/in/example-alex,Demo list,Sample approved lead
+maya@example.org,Maya,Lee,Example Ops,example.org,Head of Growth,https://www.linkedin.com/in/example-maya,Demo list,Needs client review
+hello@example.net,,,,,https://www.linkedin.com/company/example,Demo list,Role-based inbox and missing fields
+sam@example.com,Sam,Park,Example Ledger,example.com,Founder,https://www.linkedin.com/in/example-sam,Demo list,Duplicate domain sample
+alex@example.com,Alex,Kim,Example CRM,example.com,VP Sales,https://www.linkedin.com/in/example-alex,Demo list,Duplicate email sample
